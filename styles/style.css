@@ -1,0 +1,26 @@
+.FlexContainer{
+    background-color:lightgray ;
+    border: solid 2px black;
+    border-radius: 10px;
+    git config --global user.email "you@example.com"
+    git config --global user.name "Your Name"
+     justify-content: center;
+     text-align: center;
+     width: 620px;
+     height: 420px;
+
+}
+.BoxA{
+    width: 150px;
+    height: 100px;
+    border: solid 1px black;
+    align-content: center;
+    
+    
+}
+.FlexBoxC{
+    display: flex;
+    justify-content:center;
+     align-content: center;
+    
+}
